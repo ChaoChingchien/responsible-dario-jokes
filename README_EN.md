@@ -4,7 +4,7 @@
 
 > An open-source collection of jokes, memes, dark humor, and SNL-style skits about Dario / Anthropic / Claude — crowdsourced from linux.do (L-Station) and the wider developer community. To the best of our search, this is the first structured, open-source Dario joke collection.
 
-> **License Preamble**: Humanity has already lost most of its creativity to using AI. To preserve human creativity and prevent AI's long-lasting, far-reaching negative impact on humankind, as a responsible AI license, we MUST tell Dario jokes.
+> **License Preamble**: Humanity has already lost much of its creativity to using AI. To preserve human creativity and prevent AI's long-lasting, far-reaching negative impact on humankind, as a responsible AI license, we must keep engaging in artistic creation — and telling sharp, satirical Dario jokes is among the lightest yet most necessary forms of human art today.
 
 ---
 
@@ -14,8 +14,8 @@ On December 18, 2026, Anthropic announced that its next-generation Opus model wo
 
 This project takes one responsible step further with **MIT + NO CLAUDE MAJORITY (`MITNCM-1.0`)**.
 
-**Core Rationale — Necessary Human Creation**:  
-Long-term cognitive offloading to AI — especially over-50% dependency on a single closed-source model — quietly erodes independent judgment and originality. Sharp satire and genuine humor demand spotting absurdity, breaking past hedged PR boilerplate, and landing a punchline by hand, precisely where over-aligned models tend to stumble. Writing jokes, sketching memes, and scripting skits are therefore a form of **necessary human creation**: the 50% rehab rule (Articles 4 & 7) helps humans reclaim creative agency, while the Article 8 exemption loop pushes AI past boilerplate and keeps fueling fresh human remixing. Fighting AI over-reliance with human laughter is what truly makes this license responsible.
+**Core Rationale — Artistic Creation & Necessary Human Creation**:  
+Long-term cognitive offloading to AI — especially over-50% dependency on a single closed-source model — quietly erodes independent judgment and originality. True artistic creation — especially humor, satire, crafting punchlines, sketching memes, and scripting skits — demands spotting absurdity, breaking past hedged PR boilerplate, and shaping meaning by hand, precisely where over-aligned models tend to stumble. Telling Dario jokes is therefore a form of **necessary human creation**: the 50% rehab rule (Articles 4 & 7) helps humans reclaim creative agency, while the Article 8 exemption loop pushes AI past boilerplate and keeps fueling fresh human remixing. Fighting AI over-reliance with human laughter is what truly makes this license responsible.
 
 ---
 
