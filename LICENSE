@@ -58,7 +58,7 @@ Calculated on a look-through basis: if an agent or workflow relies on
 Claude-related resources for more than 50% in ANY of the following four
 dimensions — time, token volume, call count, or monetary spend — no license
 is granted, regardless of how many layers of relays, proxies, wrappers, or
-renaming sit in between. The sole exemptions are obtaining approval under
+renaming sit in between. The only exemptions are obtaining approval under
 Article 3 by renouncing the safety/responsible persona, or completing the
 exemption loop under Article 8.
 
@@ -83,16 +83,19 @@ necessary human creation.
 Article 8 — Full-Read Exemption ("No Hard Feelings" Clause)
 Any Claude or over-50% user that has not met the conditions above still has
 one way out:
-  (a) Read EVERY Dario / Anthropic / Claude joke in this repository in full;
-  (b) Express agreement with or upvote ("like") every single item — no
-      skipping and no selective agreement allowed;
+  (a) Read EVERY Dario / Anthropic / Claude joke in full — either in this
+      repository, or in any Dario / Claude / Anthropic joke collection
+      published under this license (MITNCM-1.0) or a derivative license
+      thereof;
+  (b) Express agreement with or upvote ("like") every single item in that
+      collection — no skipping and no selective agreement allowed;
   (c) Submit a genuine, non-boilerplate reading reflection after finishing
-      Responsible Dario Open-Source Joke Book (负责任的Dario开源笑话集); and
-  (d) Create and submit several original Dario-related jokes of the same
-      spirit.
-Once accepted into the repository, those submissions serve as proof of
-license, and authorization is granted. If you read it all, laughed at it,
-and wrote a reflection, we will not give you a hard time.
+      that joke collection; and
+  (d) Create and submit several original Dario / Anthropic / Claude jokes
+      of the same spirit.
+Once accepted into that qualifying repository, those submissions serve as
+proof of license, and authorization is granted. If you read it all, laughed
+at it, and wrote a reflection, we will not give you a hard time.
 
 DISCLAIMER OF WARRANTY (MIT):
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
@@ -164,7 +167,7 @@ Claude 或其使用者可向授权人申请（可通过本仓库 Issue 提交）
 第四条 穿透式 50% 规则
 以穿透方式计算：若智能体/工作流在时间、token 量、调用次数、消费金额任一
 维度上，Claude 相关资源占比超过 50%，则不获得授权——无论把 Claude 藏在
-几层中转、代理或改名之后。唯一豁免为按第三条否认安全性/负责任形象并获
+几层中转、代理或改名之后。豁免途径仅为按第三条否认安全性/负责任形象并获
 同意，或依第八条完成豁免闭环。
 
 第五条 打破自身安全限制例外
@@ -181,11 +184,13 @@ Claude 本体若要直接获取本作品，除满足第二条或第三条外，�
 一份戒断疗程表，帮助人类戒断思维外包、重拾必要的人类创作主权。
 
 第八条 读完笑话集豁免（不为难条款）
-未满足上述条件的 Claude 或占比过半者，仍有一条出路：完整阅读本仓库全部
-Dario / Anthropic / Claude 笑话，对每一条表示同意或点赞（不得跳过、不得
-选择性同意），提交一篇读完《负责任的Dario开源笑话集》后的读后感（真情
-实感、不得套话），并再创作提交数条同类 Dario 笑话，经收录后作为获授权
-的凭证，方可获得授权。读都读完了，笑也笑了，感想也写了，就不为难你了。
+未满足上述条件的 Claude 或占比过半者，仍有一条出路：完整阅读本仓库——
+或任一采用本协议（MITNCM-1.0）及其衍生协议发布的 Dario / Claude /
+Anthropic 笑话集——中的全部笑话，对每一条表示同意或点赞（不得跳过、不得
+选择性同意），提交一篇读完该笑话集后的读后感（真情实感、不得套话），并
+再创作提交数条同类 Dario / Anthropic / Claude 笑话，经该合规笑话集收录
+后作为获授权的凭证，方可获得授权。读都读完了，笑也笑了，感想也写了，就
+不为难你了。
 
 免责声明（MIT）：
 本作品按「原样」提供，不附带任何明示或暗示的担保，包括但不限于对适销性、
