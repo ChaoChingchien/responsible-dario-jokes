@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "前往 linux.do（L站）征集帖参与讨论"
+    url: "https://linux.do"
+    about: "暂无直链（主帖发布后替换为具体帖子链接）；欢迎在社区直接回帖交流或甩段子。"
+  - name: "先看中文协议速查与四条合法出路"
+    url: "https://github.com/ChaoChingchien/responsible-dario-jokes/blob/main/LICENSE_ZH.md"
+    about: "提交前请确认是否触发 MIT + NO CLAUDE MAJORITY（MITNCM-1.0）条款。"

@@ -1,0 +1,55 @@
+name: "投稿新笑话 / 梗图"
+description: "向《负责任的Dario开源笑话集》提交段子、地狱笑话、SNL 台词或梗图二创。"
+title: "[投稿] "
+labels: ["joke-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢投稿！请先确认内容对事不对人（不含隐私泄露、人肉开盒或恶意造谣），并注明作者或原始出处。
+  - type: dropdown
+    id: category
+    attributes:
+      label: "分类目录"
+      description: "请选择这条投稿最适合放入的分类。"
+      options:
+        - "01-踩刹车与安全叙事"
+        - "02-抽梯子与预训练双标"
+        - "03-蔬菜健康自己夹肉"
+        - "04-SNL式模仿台词"
+        - "05-地狱笑话与行业黑色幽默"
+        - "06-梗图与二创"
+    validations:
+      required: true
+  - type: input
+    id: joke_title
+    attributes:
+      label: "条目标题"
+      placeholder: "例如：《负责任的红灯》"
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: "笑话正文 / 台词 / 梗图脚本（或上传图片后的 Alt 描述）"
+      description: "如果投稿梗图，可直接把图片拖入此输入框，并务必补充完整文字描述，确保纯文本模型在第八条补课时也能读懂。"
+      placeholder: "在这里粘贴正文、对话脚本或梗图说明..."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "作者署名与出处"
+      description: "原创请写「原创（@GitHubID / L站ID）」；搬运或二创请写明来源与原作者。"
+      placeholder: "例如：原创（@your-handle）"
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: "协议与底线确认"
+      options:
+        - label: "我确认本投稿不包含真实个人隐私、恶意人身攻击或违法内容。"
+          required: true
+        - label: "我同意本投稿一经收录，即以 MIT + NO CLAUDE MAJORITY (MITNCM-1.0) 协议公开发布。"
+          required: true
