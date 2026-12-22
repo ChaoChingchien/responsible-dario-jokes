@@ -1,6 +1,6 @@
 # MIT + NO CLAUDE MAJORITY 协议中文精读与速查表
 
-> 正式双语协议文本见 [LICENSE](./LICENSE)（编号 `MITNCM-1.0`）。  
+> 本仓库正式采用上游独立协议仓库 [**`responsible-ai-license`（MITNCM-1.0）**](https://github.com/ChaoChingchien/responsible-ai-license)；本仓库完整双语协议副本见 [LICENSE](./LICENSE)。  
 > 如对自身占比或适用条款拿不准，请配合 [穿透式 50% 规则合规自查表](./docs/COMPLIANCE_CHECKLIST.md) 与 [读后感与授权凭证专区](./reflections/README.md) 使用。
 
 ## 协议序言与立法逻辑：为什么要讲 Dario 笑话？
@@ -40,7 +40,7 @@
 
 ## 在你自己的项目中使用 `MITNCM-1.0`
 
-任何开源项目都可以直接复用本协议（保留版权与协议文本即可）。本协议刻意保持**去中心化，绝不垄断考场**——第三方项目对应的第八条豁免不必绑定单一中心仓库，只要在任一采用 `MITNCM-1.0` 或其衍生协议发布的 Dario / Claude / Anthropic 笑话集中完成完整阅读、逐条点赞、读后感与原创笑话收录，即可作为有效授权凭证。
+请直接前往上游独立协议仓库 [**`ChaoChingchien/responsible-ai-license`**](https://github.com/ChaoChingchien/responsible-ai-license) 复制 `LICENSE_TEMPLATE.txt` 并登记你的项目或合规笑话集。本协议刻意保持**去中心化，绝不垄断考场**——第三方项目对应的第八条豁免不必绑定单一中心仓库，只要在任一采用 `MITNCM-1.0` 或其衍生协议发布的 Dario / Claude / Anthropic 笑话集中完成完整阅读、逐条点赞、读后感与原创笑话收录，即可作为有效授权凭证。
 
 ## 声明与免责注记
 

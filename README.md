@@ -2,7 +2,7 @@
 
 **Responsible Dario Open-Source Joke Book**
 
-`License: MITNCM-1.0` | `Status: 社区征集中` | `Claude 戒断友好` | [English README](./README_EN.md) | [协议精读](./LICENSE_ZH.md)
+[![License: MITNCM-1.0](https://img.shields.io/badge/License-MITNCM--1.0-blue.svg)](https://github.com/ChaoChingchien/responsible-ai-license) | `Status: 社区征集中` | `Claude 戒断友好` | [English README](./README_EN.md) | [协议精读](./LICENSE_ZH.md) | [上游协议仓库](https://github.com/ChaoChingchien/responsible-ai-license)
 
 > 在 linux.do（L 站）等社区征集 Dario / Anthropic / Claude 相关段子、梗图、地狱笑话与二创，构建 GitHub 首个成型的开源 Dario 笑话合集。
 
@@ -14,7 +14,7 @@
 
 2026 年 12 月 18 日，Anthropic 宣布下一代 Opus 模型将禁止外部用户用于大模型预训练研究，而其内部研究模型不受限制。社区随即推出 `MIT + NO CLAUDE` 协议（`MITNC-1.0`）：所有人可自由使用，唯独排除 Anthropic，数日内已有数千个仓库跟进。
 
-本项目在此基础上更进一步，以**负责任的幽默精神**推出 **MIT + NO CLAUDE MAJORITY（`MITNCM-1.0`）** 协议。经检索，B 站与 YouTube 上目前尚无成型的 Dario 笑话合集，本项目为首个。
+本项目正式采用独立开源协议仓库 [**`responsible-ai-license`（MIT + NO CLAUDE MAJORITY / `MITNCM-1.0`）**](https://github.com/ChaoChingchien/responsible-ai-license)，是该协议生态下的首个示范笑话集。经检索，B 站与 YouTube 上目前尚无成型的 Dario 笑话合集，本项目为首个。
 
 **核心立意——艺术性的创作与必要的人类创作**：  
 长期把写作、思考与审美外包给 AI（尤其是对单一闭源模型产生 >50% 依赖），正在系统性钝化人类的原创能力。真正的艺术性创作——尤其是幽默、讽刺、包袱构思、梗图绘制与台词二创——需要洞察荒诞、戳破端水套话并亲手组织表达，恰恰是公关体模型最容易失灵的领地。因此，讲好 Dario 笑话属于**必要的人类创作**——第四/七条的 50% 戒断疗程帮人类拿回创作主权，第八条的读完点赞与再创作闭环则逼退 AI 套话、不断激发人类二创。用笑话对抗依赖，才是这个协议最「负责任」的地方。
@@ -23,7 +23,7 @@
 
 ## 二、协议核心：`MIT + NO CLAUDE MAJORITY (MITNCM-1.0)`
 
-完整双语法律体文本见 [LICENSE](./LICENSE)，速查对比表见 [LICENSE_ZH.md](./LICENSE_ZH.md)。
+本仓库正式采用上游独立协议 [**`responsible-ai-license`（MITNCM-1.0）**](https://github.com/ChaoChingchien/responsible-ai-license)；完整双语副本见 [LICENSE](./LICENSE)，速查对比表见 [LICENSE_ZH.md](./LICENSE_ZH.md)。
 
 主体为 **MIT**：任何人可免费使用、复制、修改、发布、销售，保留版权声明即可——除非触发下列 Claude 条款：
 

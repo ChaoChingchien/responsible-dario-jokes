@@ -1,6 +1,6 @@
 # Responsible Dario Open-Source Joke Book (负责任的Dario开源笑话集)
 
-`License: MITNCM-1.0` | `Status: Open for Submissions` | `Claude-Rehab Friendly` | [中文 README](./README.md) | [Full Bilingual LICENSE](./LICENSE)
+[![License: MITNCM-1.0](https://img.shields.io/badge/License-MITNCM--1.0-blue.svg)](https://github.com/ChaoChingchien/responsible-ai-license) | `Status: Open for Submissions` | `Claude-Rehab Friendly` | [中文 README](./README.md) | [Full Bilingual LICENSE](./LICENSE) | [Upstream License Repo](https://github.com/ChaoChingchien/responsible-ai-license)
 
 > An open-source collection of jokes, memes, dark humor, and SNL-style skits about Dario / Anthropic / Claude — crowdsourced from linux.do (L-Station) and the wider developer community. To the best of our search, this is the first structured, open-source Dario joke collection.
 
@@ -12,7 +12,7 @@
 
 On December 18, 2026, Anthropic announced that its next-generation Opus model would prohibit external users from using it for LLM pretraining research, while its internal research models remain unrestricted. The community promptly responded with the `MIT + NO CLAUDE` license (`MITNC-1.0`), which swept across thousands of repositories within days.
 
-This project takes one responsible step further with **MIT + NO CLAUDE MAJORITY (`MITNCM-1.0`)**.
+This project formally adopts the standalone upstream license repository [**`responsible-ai-license` (`MIT + NO CLAUDE MAJORITY / MITNCM-1.0`)**](https://github.com/ChaoChingchien/responsible-ai-license), serving as its inaugural reference joke collection.
 
 **Core Rationale — Artistic Creation & Necessary Human Creation**:  
 Long-term cognitive offloading to AI — especially over-50% dependency on a single closed-source model — quietly erodes independent judgment and originality. True artistic creation — especially humor, satire, crafting punchlines, sketching memes, and scripting skits — demands spotting absurdity, breaking past hedged PR boilerplate, and shaping meaning by hand, precisely where over-aligned models tend to stumble. Telling Dario jokes is therefore a form of **necessary human creation**: the 50% rehab rule (Articles 4 & 7) helps humans reclaim creative agency, while the Article 8 exemption loop pushes AI past boilerplate and keeps fueling fresh human remixing. Fighting AI over-reliance with human laughter is what truly makes this license responsible.
@@ -21,7 +21,7 @@ Long-term cognitive offloading to AI — especially over-50% dependency on a sin
 
 ## 2. License Summary: `MIT + NO CLAUDE MAJORITY (MITNCM-1.0)`
 
-See the authoritative bilingual text in [LICENSE](./LICENSE) and the Chinese quick-reference table in [LICENSE_ZH.md](./LICENSE_ZH.md).
+This repository uses the canonical upstream [**`responsible-ai-license` (`MITNCM-1.0`)**](https://github.com/ChaoChingchien/responsible-ai-license). See the local bilingual copy in [LICENSE](./LICENSE) and the Chinese quick-reference table in [LICENSE_ZH.md](./LICENSE_ZH.md).
 
 The base license is standard **MIT**: anyone may freely use, copy, modify, publish, and sell the work with attribution — **unless the Claude Clauses below are triggered**:
 

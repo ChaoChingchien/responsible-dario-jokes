@@ -6,3 +6,6 @@ contact_links:
   - name: "先看中文协议速查与四条合法出路"
     url: "https://github.com/ChaoChingchien/responsible-dario-jokes/blob/main/LICENSE_ZH.md"
     about: "提交前请确认是否触发 MIT + NO CLAUDE MAJORITY（MITNCM-1.0）条款。"
+  - name: "查看上游独立协议仓库：responsible-ai-license"
+    url: "https://github.com/ChaoChingchien/responsible-ai-license"
+    about: "MITNCM-1.0 规范文本、通用采用模板与采用项目/合规笑话集名录。"
