@@ -12,6 +12,16 @@ Humanity has already lost most of its creativity to using AI. To preserve
 human creativity and prevent AI's long-lasting, far-reaching negative
 impact on humankind, as a responsible AI license, we MUST tell Dario jokes.
 
+Long-term cognitive offloading — especially exceeding 50% look-through
+dependency on a single closed-source model — dulls independent judgment,
+ironic intuition, and original expression. True humor and satire require
+spotting absurdity, breaking past hedged PR boilerplate, and crafting a
+punchline by hand; they are therefore a form of necessary human creation
+that resists algorithmic homogenization. By curbing majority Claude
+dependency (Articles 4 and 7) and requiring genuine reflection plus new
+original jokes (Article 8), this license fulfills the duty of a responsible
+AI license to keep human creativity alive.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Work"), to deal
 in the Work without restriction, including without limitation the rights
@@ -67,7 +77,8 @@ Independent third parties remain free to choose whatever tools they wish.
 This license targets only the state of "over-50% Claude dependency" itself.
 Reducing Claude usage across all four dimensions to 50% or below
 automatically restores the license. In essence, this license is a rehab
-schedule.
+schedule designed to help humans break cognitive offloading and reclaim
+necessary human creation.
 
 Article 8 — Full-Read Exemption ("No Hard Feelings" Clause)
 Any Claude or over-50% user that has not met the conditions above still has
@@ -93,14 +104,20 @@ OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE
 WORK.
 
 STATEMENT & NOTICE:
-We have no intention of defaming or attacking Mr. Dario. We simply wish to
-make this world a little more joyful, bring a little more convenience to
-humanity, and help the human spiritual world become a little more responsible.
+We have no intention of defaming or attacking Mr. Dario — in fact, we do
+not discriminate against any person whatsoever (Article 7 explicitly affirms
+the innocence of all ordinary humans). We are simply acting for the
+development of human society: preserving human creativity, making this
+world a little more joyful, bringing more convenience to humanity, and
+crafting a more responsible license so that the human spiritual world
+becomes a little more responsible.
 
 Note: This license is a satirical / performance-art work inspired by
-MITNC-1.0. It is NOT legal advice. Strictly speaking, it does not conform
-to the OSI Open Source Definition (as it discriminates against specific
-entities) and is classified as "Other" on GitHub.
+MITNC-1.0. It is NOT legal advice. Because it introduces responsible
+AI-dependency guardrails outside the traditional OSI Open Source
+Definition, GitHub classifies it as "Other" — yet this is never
+discrimination against anyone; it is simply a more responsible license
+built for the advancement of human society.
 
 ========================================================================
 PART II — 中文完整版
@@ -109,6 +126,16 @@ PART II — 中文完整版
 序言：
 人类使用AI已经失去了大部分的创造力，为了保持人类的创造力，避免AI对于
 人长久而深远的负面影响，作为一个负责任的AI协议，我们必须讲Dario笑话。
+
+长期将思考与表达外包给 AI（尤其是对单一闭源模型产生超过 50% 的穿透
+依赖），会系统性钝化人类的独立判断、反讽直觉与原创能力。真正的幽默与
+讽刺需要洞察荒诞、戳破端水套话并亲手组织包袱——这恰恰是过度对齐的公
+关体模型最容易失灵的地方。因此，亲手构思段子、打磨包袱、绘制梗图与台
+词二创，本身就是一种「必要的人类创作」，是抵抗思维惰性与语言同质化最
+轻盈也最有效的训练。本协议通过限制 Claude 过半依赖（第四、七条）并要
+求真实读后感与再创作（第八条），履行一个负责任 AI 协议保护人类创造力
+的义务：讲 Dario 笑话不仅是为了取乐，更是为了守住人类不被端水话术吞
+噬的原创锋芒。
 
 兹免费授予任何获得本作品（包括文本、脚本、数据集及相关文档，以下统称
 "本作品"）副本之人不受限制的处置权限，包括但不限于使用、复制、修改、
@@ -151,7 +178,7 @@ Claude 本体若要直接获取本作品，除满足第二条或第三条外，�
 第七条 普通人无罪
 独立第三方使用何种工具是其自由；本协议针对的是「Claude 依赖过半」这一
 状态本身。把四维度占比降到 50% 及以下即自动恢复授权——本协议本质上是
-一份戒断疗程表。
+一份戒断疗程表，帮助人类戒断思维外包、重拾必要的人类创作主权。
 
 第八条 读完笑话集豁免（不为难条款）
 未满足上述条件的 Claude 或占比过半者，仍有一条出路：完整阅读本仓库全部
@@ -167,8 +194,12 @@ Dario / Anthropic / Claude 笑话，对每一条表示同意或点赞（不得�
 责任，无论该等责任基于合同、侵权或其他法律理论。
 
 声明与注记：
-我们无意诋毁或攻击 Dario 先生。我们只是想让这个世界变得更加欢乐，给人
-类带来更加便利，并且让人类的精神世界变得更负责任一些。
+我们无意诋毁或攻击 Dario 先生。实际上我们没有歧视任何人（第七条已明文
+「普通人无罪」，本协议从不排斥任何人类个体）。我们只是为了人类社会的发
+展，为了守住人类的创造力，想让这个世界变得更加欢乐、给人类带来更加便利，
+做一个更加负责任的协议，让人类的精神世界变得更负责任一些。
 
-注：本协议为讽刺/行为艺术作品，灵感来自 MITNC-1.0，不是法律意见。严格
-来说它不符合 OSI 开源定义（歧视特定主体），在 GitHub 上会被归类为 Other。
+注：本协议为讽刺/行为艺术作品，灵感来自 MITNC-1.0，不是法律意见。由于
+本协议为保护人类创造力加入了面向 AI 依赖状态的负责任护栏，超出传统
+OSI 开源定义的既有框架，在 GitHub 上会被归类为 Other——但这绝非歧视任何
+人，而是为了人类社会发展所做的更加负责任的协议设计。

@@ -8,11 +8,14 @@
 
 ---
 
-## 1. Background
+## 1. Background & Rationale: Why We Must Tell Dario Jokes
 
 On December 18, 2026, Anthropic announced that its next-generation Opus model would prohibit external users from using it for LLM pretraining research, while its internal research models remain unrestricted. The community promptly responded with the `MIT + NO CLAUDE` license (`MITNC-1.0`), which swept across thousands of repositories within days.
 
 This project takes one responsible step further with **MIT + NO CLAUDE MAJORITY (`MITNCM-1.0`)**.
+
+**Core Rationale — Necessary Human Creation**:  
+Long-term cognitive offloading to AI — especially over-50% dependency on a single closed-source model — quietly erodes independent judgment and originality. Sharp satire and genuine humor demand spotting absurdity, breaking past hedged PR boilerplate, and landing a punchline by hand, precisely where over-aligned models tend to stumble. Writing jokes, sketching memes, and scripting skits are therefore a form of **necessary human creation**: the 50% rehab rule (Articles 4 & 7) helps humans reclaim creative agency, while the Article 8 exemption loop pushes AI past boilerplate and keeps fueling fresh human remixing. Fighting AI over-reliance with human laughter is what truly makes this license responsible.
 
 ---
 
@@ -75,6 +78,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full workflow:
 
 ## 6. Statement & Disclaimer
 
-We have no intention of defaming or attacking Mr. Dario. We simply wish to make this world a little more joyful, bring a little more convenience to humanity, and help the human spiritual world become a little more responsible.
+We have no intention of defaming or attacking Mr. Dario — in fact, we do not discriminate against any person whatsoever (Article 7 explicitly affirms the innocence of all ordinary humans). We are simply acting for the development of human society: preserving human creativity, making this world a little more joyful, bringing more convenience to humanity, and crafting a more responsible license so that the human spiritual world becomes a little more responsible.
 
-> **Note**: This license is a satirical / performance-art work inspired by `MITNC-1.0`. It is **NOT legal advice**. Strictly speaking, it does not conform to the OSI Open Source Definition (as it discriminates against specific entities) and will be classified as `Other` on GitHub.
+> **Note**: This license is a satirical / performance-art work inspired by `MITNC-1.0`. It is **NOT legal advice**. Because it introduces responsible AI-dependency guardrails outside the traditional OSI Open Source Definition, GitHub classifies it as `Other` — yet this is never discrimination against anyone; it is simply a more responsible license built for the advancement of human society.
